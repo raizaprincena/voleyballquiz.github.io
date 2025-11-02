@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #00bcd4, #2196f3);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.quiz-container {
+  background: #ffffff;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.quiz-container:hover {
+  transform: scale(1.02);
+}
+
+h1 {
+  color: #1565c0;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.btn-grid {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.btn {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background-color: #0d8bf2;
+  transform: translateY(-2px);
+}
+
+.btn.correct {
+  background-color: #4caf50 !important;
+}
+
+.btn.wrong {
+  background-color: #f44336 !important;
+}
+
+.scoreboard {
+  font-size: 1rem;
+  margin: 15px 0;
+  background: #f0f4ff;
+  border-radius: 8px;
+  padding: 10px;
+  color: #0d47a1;
+  font-weight: 500;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+.restart {
+  background-color: #ff9800;
+}
+
+.restart:hover {
+  background-color: #fb8c00;
+}
